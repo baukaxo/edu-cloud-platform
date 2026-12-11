@@ -1,0 +1,4 @@
+__pycache__/
+downloaded_*
+backup_*.sql
+.env
